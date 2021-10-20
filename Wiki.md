@@ -29,3 +29,8 @@ Successivamente andare nella sezione **Install** e Flashare la ROM dalla unità 
 Nel momento in cui il device terminerà la fase di installazione di LightOS, riavviarlo e attendere la fase di ultimazione. Successivamente esegure la configurazione e impostare il proprio Account Google.
 
 **Dopo aver fatto tutto ciò, è giunto il momento di godersi LightOS** ☕
+
+
+## **NOTE/BUG RISAPUTI 🔦**
+La ROM è ancora alle prime versione, dunque è scontato che ci sia qualche Bug grafico di scarso conto all'interno della UI. Abbiamo fatto il possibile per preservare e ottimizzare l'esperienza d'uso di Android 12 Stock, al fine di garantire un utilizzo fluido e privo di rallentamenti e lag del sistema. 
+* **Alcune Applicazioni di Sistema risultano non essere ancora del tutto responsive nei device con gli schermi più piccoli, ciò però non andrà ad influire sull'utilizzo quotidiano, in quanto le differenze da una risoluzione schermo ottiamale sono quasi nulle.**
