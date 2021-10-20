@@ -15,6 +15,9 @@ In questo specifico caso eseguiremo il processo tramite **TWRP**.
 ## **FLASHING E INSTALLAZIONE 💿**
 Una volta aver inserito la ROM all'interno di un'unità SD, riavviare il device in Recovery Mode, (consigliamo l'utilizzo di `TWRP` o **OrangeFox Recovery Project**) ed eseguire un Wipe della **AP** (Android Partition), nei seguenti punti:
 > Dalvik/ART
+
 > System
+
 > Data
+
 > Cache
