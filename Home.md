@@ -21,3 +21,11 @@ Una volta aver inserito la ROM all'interno di un'unità SD, riavviare il device 
 > Data
 
 > Cache
+
+Successivamente andare nella sezione **Install** e Flashare la ROM dalla unità SD. `Non siamo responsabili di eventuali Brick del Device o errori di installazione più o meno gravi ⚠️`. Il procedimento durerà circa 1 minuto, ciò dipenderà dalla potenza del vostro dispositivo.
+
+
+## **FASE DI CONFIGURAZIONE 🔧**
+Nel momento in cui il device terminerà la fase di installazione di LightOS, riavviarlo e attendere la fase di ultimazione. Successivamente esegure la configurazione e impostare il proprio Account Google.
+
+**Dopo aver fatto tutto ciò, è giunto il momento di godersi LightOS** ☕
